@@ -1,5 +1,37 @@
-# 💫 About Me:
-Currently working on Java Springboot AWS project<br>Currently learning AI/ Machine Learning<br>Recently Graduated in CS from Stockholm University<br>Looking for Full Stack Dev Roles<br>Looking for open source contribution.
+# Hi, I'm Safir Jameel 👋
+
+Backend-focused Full-Stack Developer based in Stockholm, Sweden. I specialize in building scalable web systems from scratch with a strong focus on database performance, Next.js engineering, and clean architecture.
+
+## 🛠️ Tech Stack & Tools
+
+- **Languages:** TypeScript, JavaScript, SQL, Python, Java, Swedish (B2)
+- **Frontend:** Next.js (App Router), React, Tailwind CSS, HTML5/CSS3
+- **Backend & DB:** Node.js, PostgreSQL (Tuning & Transactions), Prisma, Java Spring Boot, Apache Kafka
+- **DevOps & Cloud:** AWS (EC2, S3, CloudFront), Docker, GitHub Actions, Jenkins
+
+---
+
+## ⚡ Highlighted Project
+
+### [Lonely Rider Movie Portal](https://github.com/safirjameel/lonely-rider-group) 🎬
+A high-performance full-stack movie e-commerce web application built from scratch.
+- **Framework:** Next.js (RSC/Client Components) & TypeScript.
+- **Database:** PostgreSQL managed via Prisma. Optimized with custom database indexes and atomic transaction locks (`prisma.$transaction`) to secure checkouts and manage inventories.
+- **Payments:** Secure Stripe Hosted Checkout integration utilizing server-side session verifications.
+- **Aesthetics:** Styled with custom vanilla CSS and Radix UI components.
+
+---
+
+## 📈 GitHub Stats
+
+![Safir's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark)
+
+---
+
+📬 **Connect with me:**
+- [LinkedIn](https://linkedin.com)
+- [Email](mailto:safir.jameel@gmail.com)
 
 
 ## 🌐 Socials:
