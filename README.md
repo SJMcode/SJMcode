@@ -13,7 +13,7 @@ Backend-focused Full-Stack Developer based in Stockholm, Sweden. I specialize in
 
 ## ⚡ Highlighted Project
 
-### [Lonely Rider Movie Portal](https://github.com/safirjameel/lonely-rider-group) 🎬
+### [Lonely Rider Movie Portal](https://github.com/Gr-26-19/lonely-rider-group) 🎬
 A high-performance full-stack movie e-commerce web application built from scratch.
 - **Framework:** Next.js (RSC/Client Components) & TypeScript.
 - **Database:** PostgreSQL managed via Prisma. Optimized with custom database indexes and atomic transaction locks (`prisma.$transaction`) to secure checkouts and manage inventories.
