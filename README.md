@@ -4,7 +4,7 @@ Backend-focused Full-Stack Developer based in Stockholm, Sweden. I specialize in
 
 ## 🛠️ Tech Stack & Tools
 
-- **Languages:** TypeScript, JavaScript, SQL, Python, Java, Swedish (B2)
+- **Languages:** Next.js, TypeScript, JavaScript
 - **Frontend:** Next.js (App Router), React, Tailwind CSS, HTML5/CSS3
 - **Backend & DB:** Node.js, PostgreSQL (Tuning & Transactions), Prisma, Java Spring Boot, Apache Kafka
 - **DevOps & Cloud:** AWS (EC2, S3, CloudFront), Docker, GitHub Actions, Jenkins
