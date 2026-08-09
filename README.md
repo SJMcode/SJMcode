@@ -1,6 +1,6 @@
 # Hi, I'm Safir Jameel 👋
 
-Backend-focused Full-Stack Developer based in Stockholm, Sweden. I specialize in building scalable web systems from scratch with a strong focus on database performance, Next.js engineering, and clean architecture.
+Backend-focused Full-Stack Developer, specialize in building scalable web systems from scratch with a strong focus on database performance, Next.js engineering, and clean architecture.
 
 ## 🛠️ Tech Stack & Tools
 
