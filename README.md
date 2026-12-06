@@ -1,13 +1,13 @@
 # Hi, I'm Safir Jameel 👋
 
-Backend-focused Full-Stack Developer, specialize in building scalable web systems from scratch with a strong focus on database performance, Next.js engineering, and clean architecture.
+Backend-focused Full-Stack Developer, specialize in building scalable web systems from scratch with a strong focus on database performance, Devops engineering, and clean architecture.
 
 ## 🛠️ Tech Stack & Tools
 
-- **Languages:** Next.js, TypeScript, JavaScript
+- **Languages:** Python, Next.js, TypeScript, JavaScript
 - **Frontend:** Next.js (App Router), React, Tailwind CSS, HTML5/CSS3
 - **Backend & DB:** Node.js, PostgreSQL (Tuning & Transactions), Prisma, Java Spring Boot, Apache Kafka
-- **DevOps & Cloud:** AWS (EC2, S3, CloudFront), Docker, GitHub Actions, Jenkins
+- **DevOps & Cloud:** AWS (EC2, S3, CloudFront), Docker, GitHub Actions, Jenkins, CI/CD, Terraform, Ansible
 
 ---
 
