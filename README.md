@@ -1,14 +1,20 @@
-# Hi, I'm Safir Jameel 👋
+# Hi, I'm Safir 👋
 
-Backend-focused Full-Stack Developer, specialize in building scalable web systems from scratch with a strong focus on database performance, Devops engineering, and clean architecture.
+### Hi, I'm Safir 👋
+Backend-focused Full-Stack Developer specializing in scalable web systems built from scratch, with a strong focus on database performance, DevOps engineering, and clean architecture.
 
 ## 🛠️ Tech Stack & Tools
 
-- **Languages:** Python, Next.js, TypeScript, JavaScript
+- **Languages:** Python, TypeScript, JavaScript, Java
 - **Frontend:** Next.js (App Router), React, Tailwind CSS, HTML5/CSS3
-- **Backend & DB:** Node.js, PostgreSQL (Tuning & Transactions), Prisma, Java Spring Boot, Apache Kafka
-- **DevOps & Cloud:** AWS (EC2, S3, CloudFront), Docker, GitHub Actions, Jenkins, CI/CD, Terraform, Ansible
+- **Backend & Data:** Node.js, Flask, PostgreSQL (Tuning & Transactions), Prisma, Spring Boot, Apache Kafka
+- **DevOps & Cloud:** AWS (EC2, S3, CloudFront, IAM), Docker, GitHub Actions, Jenkins, CI/CD, Terraform, Ansible
+- **Observability & Testing:** NGINX, Prometheus (`nginx-prometheus-exporter`), `k6`, `hey`
 
+## 🎯 What I'm Focused On
+- Designing reliable APIs, transactional PostgreSQL schemas, and event-driven workflows.
+- Automating infrastructure and configuration with Terraform, Ansible, and GitHub Actions.
+- Profiling latency, load testing, and keeping cloud costs predictable across client deployments.
 ---
 
 ## ⚡ Highlighted Project
